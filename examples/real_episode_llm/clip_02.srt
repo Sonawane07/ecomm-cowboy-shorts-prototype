@@ -1,0 +1,59 @@
+1
+00:06:36,320 --> 00:06:39,899
+what's going to happen is that a lot of
+
+2
+00:06:39,899 --> 00:06:43,477
+the various tools anywhere and everywhere that provide capability
+
+3
+00:06:43,477 --> 00:06:47,056
+for this, they're now living inside of Shopify distinctly,
+
+4
+00:06:47,056 --> 00:06:50,635
+succinctly, concisely, all in one place. Yeah. Yeah. And
+
+5
+00:06:50,635 --> 00:06:54,213
+I can live inside of Shopify's ecosystem and accomplish
+
+6
+00:06:54,213 --> 00:06:57,792
+everything that I need to accomplish. That is profound.
+
+7
+00:06:57,792 --> 00:07:01,371
+It's wild. I mean, there's one feature that I
+
+8
+00:07:01,371 --> 00:07:04,949
+am absolutely mind blown away by is rollouts. So
+
+9
+00:07:04,949 --> 00:07:08,528
+roll out. Yes, rollouts. It's crazy. It's crazy. It
+
+10
+00:07:08,528 --> 00:07:12,107
+took them So Toby tweeted this this morning. It
+
+11
+00:07:12,107 --> 00:07:15,685
+took them a year to develop this feature. A
+
+12
+00:07:15,685 --> 00:07:19,264
+whole year to develop this feature. And so now
+
+13
+00:07:19,264 --> 00:07:22,843
+you can schedule theme changes and AB test rollouts
+
+14
+00:07:22,843 --> 00:07:26,421
+and then the rollouts don't go live. They are
+
+15
+00:07:26,421 --> 00:07:30,000
+AB tested against AI traffic that functions

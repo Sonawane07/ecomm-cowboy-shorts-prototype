@@ -1,0 +1,264 @@
+{
+  "episode_title": "Shopify Editions Winter '26 is Art | Chris x Colin",
+  "episode_date": "2025-12-18",
+  "generated_clip_count": 5,
+  "clips": [
+    {
+      "rank": 1,
+      "start_seconds": 468.56,
+      "end_seconds": 526.08,
+      "start_timecode": "07:49",
+      "end_timecode": "08:46",
+      "duration_seconds": 57.5,
+      "score": 9.14,
+      "score_breakdown": {
+        "hook": 0.0,
+        "ecommerce_relevance": 1.6,
+        "ai_relevance": 0.75,
+        "practical_takeaway": 0.9,
+        "specificity": 1.7,
+        "dialogue_energy": 0.2,
+        "caption_density": 1.2,
+        "intro_or_outro_penalty": 0.0,
+        "ramble_penalty": 0.0
+      },
+      "speakers": [
+        "Episode"
+      ],
+      "hook": "Shopify may let brands test conversion changes without risking real ad dollars or live traffic.",
+      "title_options": [
+        "Shopify AI Could Change CRO Testing",
+        "No More Losing Money on Bad A/B Tests?",
+        "AI-Simulated Traffic for Shopify Brands"
+      ],
+      "hashtags": [
+        "#Shopify",
+        "#CRO",
+        "#DTC"
+      ],
+      "broll_prompts": [
+        "9:16 screen recording style shot showing a marketer reviewing AI workflows for DTC notes on a laptop",
+        "tight crop of ecommerce dashboard cards with revenue, conversion rate, and customer segments",
+        "caption-friendly host reaction shot with space in the lower third for bold subtitles"
+      ],
+      "transcript": "Episode: So, is your understanding that rollouts is happening entirely with AI simulated traffic or is in some sense an intelligence replacement or an other SAS tool replacement? I don't that's happening with live traffic. I think my understanding is it's all AI traffic. Okay. Okay. which is pretty wild. And then the fact that you don't have to waste actual dollars to then beta test to see which affects conversion rate the best is bananas. That's bananas cuz like bananas. You know, you want to you want to test for a minimal viable amount of time. So it's like all right, do we do a two week test, four-week test? You're going to lose money in that four weeks. But it's they they have all of the Shopify data from customers then simulated on what's going to work. Like this is just crazy stuff, right?",
+      "caption_file": "clip_01.srt",
+      "llm_judgment": {
+        "score": 7.1,
+        "reason": "Useful ecommerce insight about AI-simulated CRO testing on Shopify, but it needs a clearer setup because the feature and context are vague at the start.",
+        "description": "A quick take on Shopify's AI-simulated testing and why it could change how DTC brands validate conversion rate experiments.",
+        "edit_notes": [
+          "Cut the opening question and start with the strongest takeaway about testing without wasting real traffic or dollars.",
+          "Add on-screen context text: \"Shopify AI simulated traffic for CRO testing\" to make the clip self-contained."
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "start_seconds": 396.32,
+      "end_seconds": 450.0,
+      "start_timecode": "06:36",
+      "end_timecode": "07:30",
+      "duration_seconds": 53.7,
+      "score": 7.89,
+      "score_breakdown": {
+        "hook": 0.0,
+        "ecommerce_relevance": 0.8,
+        "ai_relevance": 0.75,
+        "practical_takeaway": 0.9,
+        "specificity": 1.7,
+        "dialogue_energy": 0.2,
+        "caption_density": 1.2,
+        "intro_or_outro_penalty": 0.0,
+        "ramble_penalty": 0.0
+      },
+      "speakers": [
+        "Episode"
+      ],
+      "hook": "Shopify just made theme launches and A/B test rollouts way safer for DTC teams.",
+      "title_options": [
+        "Shopify Rollouts Could Change Theme Launches",
+        "The Shopify Feature DTC Teams Should Watch",
+        "Safer A/B Testing Is Coming to Shopify"
+      ],
+      "hashtags": [
+        "#Shopify",
+        "#DTC",
+        "#Ecommerce"
+      ],
+      "broll_prompts": [
+        "9:16 screen recording style shot showing a marketer reviewing AI workflows for DTC notes on a laptop",
+        "tight crop of ecommerce dashboard cards with revenue, conversion rate, and customer segments",
+        "caption-friendly host reaction shot with space in the lower third for bold subtitles"
+      ],
+      "transcript": "Episode: what's going to happen is that a lot of the various tools anywhere and everywhere that provide capability for this, they're now living inside of Shopify distinctly, succinctly, concisely, all in one place. Yeah. Yeah. And I can live inside of Shopify's ecosystem and accomplish everything that I need to accomplish. That is profound. It's wild. I mean, there's one feature that I am absolutely mind blown away by is rollouts. So roll out. Yes, rollouts. It's crazy. It's crazy. It took them So Toby tweeted this this morning. It took them a year to develop this feature. A whole year to develop this feature. And so now you can schedule theme changes and AB test rollouts and then the rollouts don't go live. They are AB tested against AI traffic that functions",
+      "caption_file": "clip_02.srt",
+      "llm_judgment": {
+        "score": 6.1,
+        "reason": "Useful Shopify-specific takeaway about scheduled theme changes and A/B test rollouts, but the clip starts mid-thought and ends before the payoff is fully explained.",
+        "description": "Shopify's new Rollouts feature could let brands schedule theme changes and test them before going live.",
+        "edit_notes": [
+          "Cut the opening filler and start at the Rollouts feature mention or use a text hook explaining what it does.",
+          "Avoid ending on the unfinished phrase about AI traffic; extend the clip to include the full explanation or cut earlier after the core takeaway."
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "start_seconds": 1189.28,
+      "end_seconds": 1236.8,
+      "start_timecode": "19:49",
+      "end_timecode": "20:37",
+      "duration_seconds": 47.5,
+      "score": 7.73,
+      "score_breakdown": {
+        "hook": 0.0,
+        "ecommerce_relevance": 0.8,
+        "ai_relevance": 0.0,
+        "practical_takeaway": 0.9,
+        "specificity": 1.7,
+        "dialogue_energy": 0.2,
+        "caption_density": 1.2,
+        "intro_or_outro_penalty": 0.0,
+        "ramble_penalty": 0.0
+      },
+      "speakers": [
+        "Episode"
+      ],
+      "hook": "Shopify may have just solved the DTC-to-wholesale problem.",
+      "title_options": [
+        "Shopify's Big Wholesale Opportunity for DTC Brands",
+        "Could Shopify Put Your Products in Retail Stores?",
+        "The Shopify Feature DTC Brands Should Watch"
+      ],
+      "hashtags": [
+        "#Shopify",
+        "#DTC",
+        "#Ecommerce",
+        "#Wholesale",
+        "#Retail"
+      ],
+      "broll_prompts": [
+        "9:16 screen recording style shot showing a marketer reviewing AI workflows for DTC notes on a laptop",
+        "tight crop of ecommerce dashboard cards with revenue, conversion rate, and customer segments",
+        "caption-friendly host reaction shot with space in the lower third for bold subtitles"
+      ],
+      "transcript": "Episode: wonder like should I just build a separate site for my B2B and then it becomes like this weird issue with search results where you're like it's weird where you're like oh no don't click that one that's our B2B wholesale like no go to the other one. If they could nail this that's incredible. like if they can really also as part of the discoverability feature where if I have a product and they actually connect me with retailers who want to have that product in store and then it becomes a discoverability thing that's craziness like that is that's the next level where you then have you know boots on the ground your products in stores your products if you're a jacket you're in REI stuff like that is very exciting very exciting kudos to Shopify",
+      "caption_file": "clip_03.srt",
+      "llm_judgment": {
+        "score": 6.2,
+        "reason": "Useful ecommerce insight about Shopify connecting DTC brands to wholesale retailers, but it starts mid-thought and is more speculative than practical.",
+        "description": "A quick take on how Shopify's B2B and discoverability features could help DTC brands expand into wholesale and retail.",
+        "edit_notes": [
+          "Cut the opening sentence about building a separate B2B site or replace it with a clearer setup.",
+          "Add on-screen text explaining: Shopify could connect DTC products with retailers looking to stock them."
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "start_seconds": 64.8,
+      "end_seconds": 118.16,
+      "start_timecode": "01:05",
+      "end_timecode": "01:58",
+      "duration_seconds": 53.4,
+      "score": 7.33,
+      "score_breakdown": {
+        "hook": 0.0,
+        "ecommerce_relevance": 0.8,
+        "ai_relevance": 0.0,
+        "practical_takeaway": 0.9,
+        "specificity": 1.7,
+        "dialogue_energy": 0.2,
+        "caption_density": 1.2,
+        "intro_or_outro_penalty": 0.0,
+        "ramble_penalty": 0.0
+      },
+      "speakers": [
+        "Episode"
+      ],
+      "hook": "Shopify Sidekick can now build custom apps for your store.",
+      "title_options": [
+        "Shopify Sidekick Can Build Custom Apps Now",
+        "This Shopify Update Could Save Store Owners Hours",
+        "Shopify Just Made Custom Apps Way Easier"
+      ],
+      "hashtags": [
+        "#Shopify",
+        "#DTC",
+        "#Ecommerce"
+      ],
+      "broll_prompts": [
+        "9:16 screen recording style shot showing a marketer reviewing Shopify growth notes on a laptop",
+        "tight crop of ecommerce dashboard cards with revenue, conversion rate, and customer segments",
+        "caption-friendly host reaction shot with space in the lower third for bold subtitles"
+      ],
+      "transcript": "Episode: This is I think we should take a little mini moment of silence in honor of this website. Toby Harley team pop off. Pop off. I mean this this is this is it is a work of art. And not only does it look cool, but what they are releasing in here is truly I feel game changer. Crazy stuff in here. It's it's game changer for the whole for the whole community. Yeah. I mean, in my mind, number one, it looks like their sidekick. Their sidekick can build custom apps for you now designed to specifically meet your business needs inside of Shopify. Where was this when I was building a store? Yeah, exactly. [laughter] Exactly. This would have been so helpful.",
+      "caption_file": "clip_04.srt",
+      "llm_judgment": {
+        "score": 5.8,
+        "reason": "Useful Shopify update with a clear ecommerce implication, but the clip needs trimming because it opens with praise/banter before the actual payoff.",
+        "description": "Shopify Sidekick is getting a major upgrade: custom app building inside Shopify for merchant-specific business needs.",
+        "edit_notes": [
+          "Cut the opening moment-of-silence and website praise; start at the Sidekick/custom apps line.",
+          "Add on-screen text explaining the payoff: 'AI-built custom Shopify apps for your business needs.'"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "start_seconds": 96.0,
+      "end_seconds": 155.6,
+      "start_timecode": "01:36",
+      "end_timecode": "02:36",
+      "duration_seconds": 59.6,
+      "score": 6.95,
+      "score_breakdown": {
+        "hook": 0.0,
+        "ecommerce_relevance": 0.8,
+        "ai_relevance": 0.0,
+        "practical_takeaway": 0.9,
+        "specificity": 1.7,
+        "dialogue_energy": 0.2,
+        "caption_density": 1.2,
+        "intro_or_outro_penalty": 0.0,
+        "ramble_penalty": 0.0
+      },
+      "speakers": [
+        "Episode"
+      ],
+      "hook": "Shopify Sidekick can now build custom apps for your store.",
+      "title_options": [
+        "Shopify Sidekick Can Build Custom Apps Now",
+        "This Shopify Update Is Huge for Lean DTC Teams",
+        "Shopify Just Armed Small Brands With Custom Apps"
+      ],
+      "hashtags": [
+        "#Shopify",
+        "#DTC",
+        "#Ecommerce"
+      ],
+      "broll_prompts": [
+        "9:16 screen recording style shot showing a marketer reviewing Shopify growth notes on a laptop",
+        "tight crop of ecommerce dashboard cards with revenue, conversion rate, and customer segments",
+        "caption-friendly host reaction shot with space in the lower third for bold subtitles"
+      ],
+      "transcript": "Episode: Yeah. I mean, in my mind, number one, it looks like their sidekick. Their sidekick can build custom apps for you now designed to specifically meet your business needs inside of Shopify. Where was this when I was building a store? Yeah, exactly. [laughter] Exactly. This would have been so helpful. Exactly. I feel this is like truly arm the rebels type moment. You know, my father-in-law, he is my father-in-law is like the smartest guy. He's the most practical indie scientific. He's got a PhD in chemistry. the guy, he he worked in this chemical company for years and he built custom-coded custom apps just to live inside of the business. This is like what he did. And he he wasn't even like the IT guy or the computer science guy. He just did it, you know, for the business because it helped what he was",
+      "caption_file": "clip_05.srt",
+      "llm_judgment": {
+        "score": 5.4,
+        "reason": "Useful Shopify update with a clear ecommerce angle, but the clip starts weak and drifts into a personal anecdote before delivering a strong practical payoff.",
+        "description": "Shopify Sidekick is moving beyond assistance and into building custom apps tailored to your store's operations.",
+        "edit_notes": [
+          "Cut the opening filler and start with the line about Sidekick building custom apps for Shopify stores.",
+          "Trim or heavily shorten the father-in-law anecdote so the clip stays focused on the ecommerce takeaway."
+        ]
+      }
+    }
+  ],
+  "next_steps": [
+    "Human reviews top ranked clips.",
+    "Render vertical cuts with captions.",
+    "Publish approved clips with generated titles and hashtags."
+  ]
+}

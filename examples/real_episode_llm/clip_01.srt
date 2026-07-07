@@ -1,0 +1,67 @@
+1
+00:07:48,560 --> 00:07:51,944
+So, is your understanding that rollouts is happening entirely
+
+2
+00:07:51,944 --> 00:07:55,327
+with AI simulated traffic or is in some sense
+
+3
+00:07:55,327 --> 00:07:58,711
+an intelligence replacement or an other SAS tool replacement?
+
+4
+00:07:58,711 --> 00:08:02,094
+I don't that's happening with live traffic. I think
+
+5
+00:08:02,094 --> 00:08:05,478
+my understanding is it's all AI traffic. Okay. Okay.
+
+6
+00:08:05,478 --> 00:08:08,861
+which is pretty wild. And then the fact that
+
+7
+00:08:08,861 --> 00:08:12,245
+you don't have to waste actual dollars to then
+
+8
+00:08:12,245 --> 00:08:15,628
+beta test to see which affects conversion rate the
+
+9
+00:08:15,628 --> 00:08:19,012
+best is bananas. That's bananas cuz like bananas. You
+
+10
+00:08:19,012 --> 00:08:22,395
+know, you want to you want to test for
+
+11
+00:08:22,395 --> 00:08:25,779
+a minimal viable amount of time. So it's like
+
+12
+00:08:25,779 --> 00:08:29,162
+all right, do we do a two week test,
+
+13
+00:08:29,162 --> 00:08:32,546
+four-week test? You're going to lose money in that
+
+14
+00:08:32,546 --> 00:08:35,929
+four weeks. But it's they they have all of
+
+15
+00:08:35,929 --> 00:08:39,313
+the Shopify data from customers then simulated on what's
+
+16
+00:08:39,313 --> 00:08:42,696
+going to work. Like this is just crazy stuff,
+
+17
+00:08:42,696 --> 00:08:46,080
+right?

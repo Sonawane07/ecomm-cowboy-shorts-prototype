@@ -1,0 +1,127 @@
+{
+  "episode_title": "OpenAI Smart Glasses? Plus Serge Liberman joins live",
+  "episode_date": "2026-06-29",
+  "source_note": "Synthetic demo transcript inspired by public Ecomm Cowboy newsletter topics. Not a verbatim episode transcript.",
+  "segments": [
+    {
+      "start": 0,
+      "end": 12,
+      "speaker": "Colin",
+      "text": "Welcome back to Ecomm Cowboy. Today we are talking OpenAI smart glasses, Prime Day expectations, and what DTC teams should actually do with all this AI noise."
+    },
+    {
+      "start": 12,
+      "end": 25,
+      "speaker": "Chris",
+      "text": "The mistake brands make is treating every new AI device like a press release instead of asking how it changes the customer's path to purchase."
+    },
+    {
+      "start": 25,
+      "end": 40,
+      "speaker": "Colin",
+      "text": "Exactly. If smart glasses make search more ambient, the brand page and the product feed become your storefront before somebody ever opens a browser."
+    },
+    {
+      "start": 40,
+      "end": 54,
+      "speaker": "Chris",
+      "text": "That means your product data, reviews, sizing answers, shipping promises, and comparison content need to be machine readable. It is not just SEO anymore."
+    },
+    {
+      "start": 54,
+      "end": 70,
+      "speaker": "Colin",
+      "text": "Here is the play for operators: pick your top ten revenue products and ask whether an AI assistant could confidently explain who each product is for, what makes it different, and why it is worth the price."
+    },
+    {
+      "start": 70,
+      "end": 88,
+      "speaker": "Chris",
+      "text": "If the assistant cannot answer that from your page, a human shopper probably cannot either. That is the uncomfortable truth for a lot of Shopify stores."
+    },
+    {
+      "start": 88,
+      "end": 102,
+      "speaker": "Colin",
+      "text": "Prime Day is another version of the same problem. Everyone is watching discount depth, but the better question is how much demand you can convert without training customers to wait for a coupon."
+    },
+    {
+      "start": 102,
+      "end": 118,
+      "speaker": "Chris",
+      "text": "One simple test is to separate the offer from the urgency. You can give a bundle, a gift, or early access without making the entire brand feel like a clearance rack."
+    },
+    {
+      "start": 118,
+      "end": 134,
+      "speaker": "Colin",
+      "text": "What most brands miss is that Prime Day is a research event for non-Amazon stores. People compare prices, scan reviews, and then come back through paid social or email later."
+    },
+    {
+      "start": 134,
+      "end": 151,
+      "speaker": "Chris",
+      "text": "So measure the week after, not just the day of. Look at branded search, email capture, repeat sessions, and whether your creative answered the objections people discovered on Amazon."
+    },
+    {
+      "start": 151,
+      "end": 166,
+      "speaker": "Colin",
+      "text": "For short-form content, that is the clip. Stop saying Prime Day was soft or strong and start saying here are the three signals that predict whether the promo actually worked."
+    },
+    {
+      "start": 166,
+      "end": 184,
+      "speaker": "Serge",
+      "text": "From the product side, customer education matters more than a lot of teams admit. If someone does not understand the ritual, they will compare you only on price."
+    },
+    {
+      "start": 184,
+      "end": 202,
+      "speaker": "Colin",
+      "text": "That is such a good point. A premium product needs content that reduces hesitation. Not just lifestyle shots, but use cases, maintenance answers, and proof that the product fits into a real routine."
+    },
+    {
+      "start": 202,
+      "end": 220,
+      "speaker": "Serge",
+      "text": "The simplest way is to turn support questions into creative briefs. Every ticket that says how do I choose, how do I clean it, or why is this different can become a TikTok script."
+    },
+    {
+      "start": 220,
+      "end": 238,
+      "speaker": "Chris",
+      "text": "And it is cheaper than guessing. Your customer already handed you the hook, the objection, and the language they use. That is better than a blank prompt in ChatGPT."
+    },
+    {
+      "start": 238,
+      "end": 254,
+      "speaker": "Colin",
+      "text": "The takeaway is build a weekly loop. Support tickets become scripts, scripts become UGC briefs, UGC becomes ads, and the comments become the next support ticket analysis."
+    },
+    {
+      "start": 254,
+      "end": 272,
+      "speaker": "Serge",
+      "text": "That loop also helps product. When three different creators explain the same confusion, you know the issue is not just ad copy. It may be packaging, onboarding, or the offer."
+    },
+    {
+      "start": 272,
+      "end": 287,
+      "speaker": "Colin",
+      "text": "I want DTC teams to hear that. AI is useful when it closes the loop faster, not when it creates more dashboards nobody reads."
+    },
+    {
+      "start": 287,
+      "end": 304,
+      "speaker": "Chris",
+      "text": "That is the headline. The operator who wins is not the one with the fanciest AI stack. It is the one who turns the show, the customer call, and the review thread into action by tomorrow."
+    },
+    {
+      "start": 304,
+      "end": 318,
+      "speaker": "Colin",
+      "text": "We will put links and timestamps in the newsletter. Subscribe if you want the daily recap and we will see you tomorrow at noon Central."
+    }
+  ]
+}
