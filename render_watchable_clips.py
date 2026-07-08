@@ -9,6 +9,12 @@ from pathlib import Path
 import imageio_ffmpeg
 
 
+CAPTION_STYLE = (
+    "force_style='Fontsize=12,PrimaryColour=&HFFFFFF&,"
+    "OutlineColour=&H000000&,BorderStyle=3,MarginV=18'"
+)
+
+
 def ffmpeg_path() -> str:
     return imageio_ffmpeg.get_ffmpeg_exe()
 
@@ -66,19 +72,51 @@ def render_clip(
     output_path: Path,
     width: int,
     height: int,
+    layout: str,
 ) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     caption_path = captions_dir / clip["caption_file"]
     relative_caption_path = output_path.with_suffix(".render.srt")
     write_relative_srt(caption_path, relative_caption_path, float(clip["start_seconds"]))
-    vf = (
-        f"scale=-2:{height},"
-        f"crop={width}:{height}:(iw-{width})/2:0,"
-        f"subtitles='{relative_caption_path.as_posix()}':"
-        "force_style='Fontsize=18,PrimaryColour=&HFFFFFF&,"
-        "OutlineColour=&H000000&,BorderStyle=3'"
-    )
-    command = [
+    command = base_ffmpeg_command(source_video, clip)
+    if layout == "split-stack":
+        caption_band_height = make_even(max(180, height // 6))
+        panel_height = (height - caption_band_height) // 2
+        panel_height = make_even(panel_height)
+        caption_band_height = height - panel_height * 2
+        filter_complex = (
+            "[0:v]split=2[leftsrc][rightsrc];"
+            f"[leftsrc]crop=iw/2:ih:0:0,scale=-2:{panel_height},"
+            f"pad={width}:{panel_height}:(ow-iw)/2:(oh-ih)/2[left];"
+            f"[rightsrc]crop=iw/2:ih:iw/2:0,scale=-2:{panel_height},"
+            f"pad={width}:{panel_height}:(ow-iw)/2:(oh-ih)/2[right];"
+            f"color=c=black:s={width}x{caption_band_height}:r=24:d={clip['duration_seconds']:.2f}[captionbar];"
+            f"[left][right][captionbar]vstack=inputs=3,"
+            f"pad={width}:{height}:0:0,"
+            "fps=24,setsar=1,"
+            f"subtitles='{relative_caption_path.as_posix()}':{CAPTION_STYLE}[v]"
+        )
+        command.extend(["-filter_complex", filter_complex, "-map", "[v]", "-map", "0:a:0"])
+    else:
+        vf = (
+            f"scale=-2:{height},"
+            f"crop={width}:{height}:(iw-{width})/2:0,"
+            f"subtitles='{relative_caption_path.as_posix()}':{CAPTION_STYLE}"
+        )
+        command.extend(["-vf", vf])
+    command.extend(output_options(output_path))
+    try:
+        subprocess.run(command, check=True)
+    finally:
+        relative_caption_path.unlink(missing_ok=True)
+
+
+def make_even(value: int) -> int:
+    return value if value % 2 == 0 else value - 1
+
+
+def base_ffmpeg_command(source_video: Path, clip: dict) -> list[str]:
+    return [
         ffmpeg_path(),
         "-y",
         "-ss",
@@ -87,8 +125,11 @@ def render_clip(
         f"{clip['end_seconds']:.2f}",
         "-i",
         str(source_video),
-        "-vf",
-        vf,
+    ]
+
+
+def output_options(output_path: Path) -> list[str]:
+    return [
         "-c:v",
         "libx264",
         "-preset",
@@ -103,10 +144,6 @@ def render_clip(
         "+faststart",
         str(output_path),
     ]
-    try:
-        subprocess.run(command, check=True)
-    finally:
-        relative_caption_path.unlink(missing_ok=True)
 
 
 def parse_args() -> argparse.Namespace:
@@ -118,6 +155,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--top", default=3, type=int, help="Number of top clips to render.")
     parser.add_argument("--width", default=720, type=int, help="Output width.")
     parser.add_argument("--height", default=1280, type=int, help="Output height.")
+    parser.add_argument(
+        "--layout",
+        choices=["split-stack", "center-crop"],
+        default="split-stack",
+        help="Vertical render layout. split-stack keeps both split-screen speakers visible.",
+    )
     return parser.parse_args()
 
 
@@ -128,7 +171,7 @@ def main() -> None:
     for clip in clips:
         output_path = args.output_dir / f"clip_{clip['rank']:02}.mp4"
         print(f"Rendering {output_path} from {clip['start_timecode']}-{clip['end_timecode']}...")
-        render_clip(args.source_video, args.captions_dir, clip, output_path, args.width, args.height)
+        render_clip(args.source_video, args.captions_dir, clip, output_path, args.width, args.height, args.layout)
     print(f"Rendered {len(clips)} MP4 clip(s) to {args.output_dir}")
 
 

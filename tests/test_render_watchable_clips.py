@@ -2,12 +2,16 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from render_watchable_clips import seconds_to_srt_time, srt_time_to_seconds, write_relative_srt
+from render_watchable_clips import make_even, seconds_to_srt_time, srt_time_to_seconds, write_relative_srt
 
 
 class RenderWatchableClipsTests(unittest.TestCase):
     def test_srt_time_round_trip(self):
         self.assertEqual(seconds_to_srt_time(srt_time_to_seconds("00:07:48,560")), "00:07:48,560")
+
+    def test_make_even(self):
+        self.assertEqual(make_even(533), 532)
+        self.assertEqual(make_even(534), 534)
 
     def test_write_relative_srt_shifts_absolute_episode_time(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -90,6 +90,8 @@ uv run yt-dlp -f 18 -o "input/1RUHsWvJdcI.mp4" "https://www.youtube.com/watch?v=
 uv run python render_watchable_clips.py --source-video input/1RUHsWvJdcI.mp4 --clips-json output/real_episode_llm/clips.json --captions-dir output/real_episode_llm --output-dir examples/watchable_clips --top 3
 ```
 
+The default render layout is `split-stack`, which preserves both sides of a horizontal split-screen episode by stacking the two speaker panels vertically and reserving a caption band at the bottom.
+
 ## Transcript Format
 
 ```json
