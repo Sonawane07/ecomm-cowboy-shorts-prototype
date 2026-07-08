@@ -8,6 +8,7 @@ The demo is intentionally dependency-light so it can run on any laptop:
 - produces clipped transcript windows under a configurable Shorts duration
 - generates suggested titles, caption files, b-roll prompts, hashtags, upload notes, and ffmpeg render commands
 - supports optional source video paths without requiring ffmpeg during the analysis step
+- renders lightweight vertical MP4 samples when a source video is available
 
 ## Quick Start
 
@@ -34,6 +35,7 @@ A checked-in real-episode sample is available at:
 - `examples/real_episode_llm/clips.json`
 - `examples/real_episode_llm/clip_01.srt` etc.
 - `examples/real_episode_llm/render_commands.ps1`
+- `examples/watchable_clips/clip_01.mp4` etc.
 
 To run with a real episode transcript:
 
@@ -79,6 +81,13 @@ For a stronger real-episode pass, let the LLM judge a larger candidate pool and 
 
 ```powershell
 uv run python shorts_pipeline.py --input sample_data/youtube_1RUHsWvJdcI_transcript.json --output output/real_episode_llm --use-llm --candidate-pool 15 --top 5
+```
+
+Render watchable vertical MP4 samples:
+
+```powershell
+uv run yt-dlp -f 18 -o "input/1RUHsWvJdcI.mp4" "https://www.youtube.com/watch?v=1RUHsWvJdcI"
+uv run python render_watchable_clips.py --source-video input/1RUHsWvJdcI.mp4 --clips-json output/real_episode_llm/clips.json --captions-dir output/real_episode_llm --output-dir examples/watchable_clips --top 3
 ```
 
 ## Transcript Format
